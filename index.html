@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meneladani Asmaul Husna — Presentasi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lateef&family=Nunito:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: linear-gradient(180deg,#0b3d2e 0%, #114b38 100%);
+      --accent: #f6d365;
+      --muted: rgba(255,255,255,0.85);
+      --card: rgba(255,255,255,0.06);
+      --glass: rgba(255,255,255,0.06);
+      font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;margin:0;background:var(--bg1);color:var(--muted)}
+    /* full-screen vertical slides using CSS scroll-snap */
+    .deck{
+      height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory;scroll-behavior:smooth;
+    }
+    .slide{
+      scroll-snap-align:start;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px;box-sizing:border-box;position:relative;
+    }
+    .card{max-width:960px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter:blur(6px);border-radius:20px;padding:36px;box-shadow:0 10px 30px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.05)}
+    h1{font-size:40px;margin:6px 0 12px;font-weight:800;letter-spacing:0.6px}
+    h2{font-size:28px;margin:6px 0 12px;font-weight:700}
+    p.lead{font-size:17px;line-height:1.6;color:rgba(255,255,255,0.95)}
+    .arabic{font-family: 'Lateef', serif;font-size:36px;color:var(--accent);margin-bottom:8px}
+    .ornament{position:absolute;right:36px;top:36px;opacity:0.12;width:220px}
+    .footer{margin-top:18px;font-size:13px;opacity:0.8}
+    /* ornament svg style inside slides */
+    .slide .aside-orn{position:absolute;left:40px;bottom:40px;opacity:0.12;width:260px}
+    .grid-ex{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+    .example{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+    ul{margin:8px 0 0 18px}
+    /* navigation hint */
+    .hint{position:fixed;right:18px;bottom:18px;background:rgba(0,0,0,0.25);padding:10px 14px;border-radius:999px;font-size:13px;backdrop-filter:blur(4px)}
+    /* responsive */
+    @media (max-width:860px){.card{padding:22px;border-radius:12px}h1{font-size:30px} .grid-ex{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="deck">
+
+   <!-- Perkenalan -->
+<section class="slide">
+  <div class="card">
+    <h2>Perkenalan</h2>
+    <p class="lead">
+      Assalamu’alaikum warahmatullahi wabarakatuh.<br><br>
+      Perkenalkan, kami adalah:
+    </p>
+    <ul>
+      <li><strong>Achmad Nizam</strong></li>
+      <li><strong>Bilfaqih Alfian</strong></li>
+    </ul>
+    <p class="lead">
+      Kami menyusun presentasi ini dengan tujuan untuk memperdalam pemahaman tentang 
+      <strong>Asmaul Husna</strong> — khususnya sifat-sifat Allah 
+      <em>Al-Bashir, As-Sami’, Al-Khabir, dan Al-‘Alim</em> — serta bagaimana 
+      kita dapat meneladani sifat-sifat tersebut dalam kehidupan sehari-hari.
+    </p>
+    <div class="footer">Semoga bermanfaat dan membawa keberkahan. Aamiin.</div>
+  </div>
+</section>
+
+    <!-- Pengertian Asmaul Husna -->
+    <section class="slide" style="background: linear-gradient(180deg,#083022 0%, #0b2f27 100%)">
+      <div class="card">
+        <h2>Pengertian Asmaul Husna</h2>
+        <p class="lead">Asmaul Husna merujuk pada nama-nama Allah yang menggambarkan kesempurnaan-sifat-Nya. Nama-nama ini bukan sekadar label, melainkan cermin sifat ilahi yang mengandung hikmah dan tuntunan. Memahami Asmaul Husna berarti mempelajari cara Allah berinteraksi dengan ciptaan—dalam ilmu, perhatian, pengamatan, serta kasih sayang-Nya. Ketika seseorang merenungkan nama-nama tersebut, ia dipanggil untuk menyesuaikan niat, perkataan, dan tindakan agar serupa dalam bentuk yang layak: misalnya dengan bersikap peka terhadap keadaan orang lain, menjaga amanah, dan menuntut ilmu demi kebaikan bersama. Dalam tradisi tasawuf dan etika Islam, menghayati Asmaul Husna juga menjadi jalan memperdalam kesadaran spiritual, memperkaya ibadah, serta menumbuhkan empati dan tanggung jawab sosial yang nyata.</p>
+        <div class="footer">(Refleksi panjang untuk membantu guru dan siswa memahami implikasi praktis setiap nama.)</div>
+      </div>
+    </section>
+
+    <!-- Al-Bashir -->
+    <section class="slide">
+      <div class="card">
+        <h2>Al-Bashir — Maha Melihat</h2>
+        <div class="arabic">ٱلْبَصِيرُ</div>
+        <p class="lead">Makna: Allah Maha Melihat segala sesuatu — tampak maupun tersembunyi, niat maupun amal. 'Melihat' di sini bukan sekadar penglihatan fisik, melainkan kesadaran menyeluruh terhadap eksistensi dan realitas makhluk-Nya. Menyadari kehadiran pengawasan Ilahi mengajak setiap Muslim untuk rendah hati dan bertanggung jawab.</p>
+        <h3>Contoh meneladani (4 contoh terperinci)</h3>
+        <div class="grid-ex">
+          <div class="example"><strong>1. Kejujuran saat tiada pengawas</strong><p>Menjadi pribadi yang jujur pada akuntabilitas kecil—mengembalikan uang lebih, mengakui kesalahan dalam pekerjaan sekolah, atau tidak memotong antrian meski tak ada yang melihat.</p></div>
+          <div class="example"><strong>2. Menjaga ucapan dan tindakan</strong><p>Menghindari fitnah, gosip, dan candaan merendahkan karena menyadari setiap kata tercatat. Menahan diri saat emosi agar tidak melukai orang lain.</p></div>
+          <div class="example"><strong>3. Merawat lingkungan</strong><p>Melihat alam sebagai amanah: tidak membuang sampah sembarangan, menghijaukan pekarangan, dan menjaga sumber daya untuk generasi berikut.</p></div>
+          <div class="example"><strong>4. Kesungguhan ibadah</strong><p>Beribadah dengan khusyuk dan konsisten bukan sekadar untuk dilihat manusia, melainkan untuk membangun hubungan tulus dengan Sang Pemberi Rahmat.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- As-Sami' -->
+    <section class="slide" style="background: linear-gradient(180deg,#0b2740 0%, #062033 100%)">
+      <div class="card">
+        <h2>As-Sami' — Maha Mendengar</h2>
+        <div class="arabic">ٱلسَّمِيعُ</div>
+        <p class="lead">Makna: Allah mendengar segala suara dan keluhan, baik yang tersuarakan maupun yang terpendam dalam hati. Kebisuan hati bukanlah penghalang bagi-Nya. Sikap ketakwaan tercermin melalui kesadaran bahwa doa, ratapan, dan niat kita senantiasa sampai kepada-Nya.</p>
+        <h3>Contoh meneladani (4 contoh terperinci)</h3>
+        <div class="grid-ex">
+          <div class="example"><strong>1. Mendengar dengan empati</strong><p>Menjadi pendengar aktif bagi teman yang sedang bersedih: memberi perhatian penuh, menanyakan kabar, dan tidak tergesa memberi solusi yang meremehkan perasaan mereka.</p></div>
+          <div class="example"><strong>2. Menjaga rahasia</strong><p>Tidak menyebarkan curahan hati orang lain. Dengan demikian, kita menirukan kesetiaan mendengar yang penuh penghormatan.</p></div>
+          <div class="example"><strong>3. Menjawab panggilan yang baik</strong><p>Merespons permohonan tolong—baik sosial maupun agama—segera ketika mampu, karena Allah mendengar hamba yang berseru kepada-Nya.</p></div>
+          <div class="example"><strong>4. Doa yang tulus</strong><p>Melatih kebiasaan berdoa secara sungguh-sungguh dan konsisten memohon petunjuk, serta menunggu hasil dengan kesabaran, yakin bahwa setiap do’a didengar oleh-Nya.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Al-Khabir -->
+    <section class="slide">
+      <div class="card">
+        <h2>Al-Khabir — Maha Mengetahui secara Mendalam</h2>
+        <div class="arabic">ٱلْخَبِيرُ</div>
+        <p class="lead">Makna: Allah mengetahui secara teliti hingga hal-hal yang paling rinci termasuk kondisi batin seseorang. Pengetahuan ini mencakup konteks, niat, dan dampak perbuatan. Keyakinan akan hal ini mendorong pelaksanaan amal yang bertanggung jawab dan pembersihan niat.</p>
+        <h3>Contoh meneladani (4 contoh terperinci)</h3>
+        <div class="grid-ex">
+          <div class="example"><strong>1. Introspeksi niat</strong><p>Sebelum bertindak, memeriksa niat agar setiap perbuatan bermakna: apakah untuk pamer, teladan, atau semata mencari ridha Ilahi.</p></div>
+          <div class="example"><strong>2. Memperbaiki kualitas amal</strong><p>Menjaga kualitas ibadah—lebih menekankan khidmat, ketepatan, dan keikhlasan daripada sekadar kuantitas.</p></div>
+          <div class="example"><strong>3. Membina hubungan hati</strong><p>Bekerja untuk memperbaiki niat dalam berdakwah, mengajar, atau membantu sesama agar tidak kosong dan mengandung kejujuran spiritual.</p></div>
+          <div class="example"><strong>4. Etika dalam penelitian dan ilmu</strong><p>Bagi pelajar dan guru: menjaga integritas akademik, menyebut sumber, dan menggunakan ilmu untuk maslahat bukan kebanggaan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Al-'Alim -->
+    <section class="slide" style="background: linear-gradient(180deg,#2a1f47 0%, #18102b 100%)">
+      <div class="card">
+        <h2>Al-'Alim — Maha Mengetahui</h2>
+        <div class="arabic">ٱلْعَلِيمُ</div>
+        <p class="lead">Makna: Allah Maha Mengetahui tanpa batas: yang sudah, yang sedang, dan yang akan terjadi. Pengetahuan-Nya sempurna dan menyeluruh. Kesadaran akan hal ini menumbuhkan sikap rendah hati dalam menuntut ilmu dan tanggung jawab dalam penggunaannya.</p>
+        <h3>Contoh meneladani (4 contoh terperinci)</h3>
+        <div class="grid-ex">
+          <div class="example"><strong>1. Rajin menuntut ilmu</strong><p>Menginvestasikan waktu untuk belajar agama dan ilmu umum dengan niat untuk memberi manfaat, menyampaikan secara benar, dan terus meningkatkan kompetensi.</p></div>
+          <div class="example"><strong>2. Mengajar dengan etika</strong><p>Seorang guru menyampaikan materi dengan jelas, tidak menyembunyikan kesalahan, dan menerima koreksi demi kebaikan peserta didik.</p></div>
+          <div class="example"><strong>3. Bersikap tawadhu'</strong><p>Menerima bahwa pengetahuan kita terbatas dan selalu membuka diri untuk belajar dari orang lain, tanpa merasa superior.</p></div>
+          <div class="example"><strong>4. Membuat keputusan berlandaskan ilmu</strong><p>Dalam urusan keluarga, pekerjaan, atau masyarakat: mencari informasi yang benar sebelum mengambil keputusan penting, dan berkonsultasi dengan yang ahli.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kesimpulan -->
+    <section class="slide">
+      <div class="card">
+        <h2>Kesimpulan</h2>
+        <p class="lead">Memahami Asmaul Husna bukan hanya kajian teoretis, melainkan panggilan untuk transformasi akhlak. Dengan meneladani Al-Bashir, As-Sami', Al-Khabir, dan Al-'Alim, seorang Muslim didorong menjadi pribadi yang jujur, peka, introspektif, dan berilmu. Implementasi sifat-sifat ini menghasilkan masyarakat yang lebih adil, peduli, dan beradab.</p>
+      </div>
+    </section>
+
+    <!-- Penutup -->
+    <section class="slide" style="background: linear-gradient(180deg,#071a18 0%, #07121a 100%)">
+      <div class="card">
+        <h2>Penutup</h2>
+        <p class="lead">Semoga presentasi ini menjadi sarana untuk merenung dan beramal. Marilah kita niatkan setiap perubahan kecil dalam diri sebagai langkah meneladani sifat-sifat Ilahi demi kebaikan bersama. Wassalam.</p>
+        <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+          <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" r="30" fill="none" stroke="#f6d365" stroke-width="3"/><text x="32" y="36" text-anchor="middle" font-family="Lateef, serif" font-size="18" fill="#f6d365">سُبْحَانَهُ</text></svg>
+          <div style="font-size:13px;opacity:0.9">Terima kasih — Sumber utama: renungan klasik dan ajaran Islam.</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="hint">Gulir ke atas atau ke bawah untuk berpindah slide</div>
+
+</body>
+</html>
